@@ -31,10 +31,11 @@ https://meysam.io/blog/ai-assisted-coding-killed-programming-joy/,AI-Assisted Co
 
 ```sh
 pip install sitemap-harvester
-sitemap-harvester --url meysam.io --output pages.csv
+sitemap-harvester --url example.com --output pages.csv
 ```
 
-Progress goes to stderr while it runs, and `pages.csv` is written at the end.
+Put your own site in place of `example.com`: it has to publish a sitemap. Progress goes to stderr
+while it runs, and `pages.csv` is written at the end.
 
 ## Options
 
