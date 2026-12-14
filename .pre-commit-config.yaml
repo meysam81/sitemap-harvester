@@ -59,14 +59,14 @@ repos:
           - --autofix
         exclude: .*docs/blog/codes/2024/0012/junk/registration-flow-response.json
   - repo: https://github.com/alessandrojcm/commitlint-pre-commit-hook
-    rev: 25d0a52aa8bc0fc242613346792dc8d726c13347 # frozen: v9.26.0
+    rev: 1f1ac45c93d1c2ce36b71330252c489a5f4f2724 # frozen: v9.27.0
     hooks:
       - id: commitlint
         language: node
         stages: [commit-msg]
-        additional_dependencies: ["@commitlint/config-conventional@21.2.4"]
+        additional_dependencies: ["@commitlint/config-conventional@21.3.0"]
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 39d9ac5938dadb73df0564a45f163e25ff9fa6e2 # frozen: v0.16.1
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10 # frozen: v0.17.6
     hooks:
       - id: ruff
         types_or:
